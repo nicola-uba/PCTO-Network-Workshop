@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-label="La stringa dei permessi: tipo di file, poi tre lettere per proprietario, gruppo e altri">
+<defs><marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc145"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fb49c"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ef8a73"/></marker></defs>
+<rect width="960" height="330" rx="16" fill="#10231f"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<g font-family="Menlo, Consolas, monospace">
+<text x="120" y="85" font-size="54" fill="#b9cbc4" text-anchor="middle" font-weight="700">-</text>
+<text x="325" y="85" font-size="54" fill="#ffc145" text-anchor="middle" font-weight="700">rw-</text>
+<text x="565" y="85" font-size="54" fill="#5fb49c" text-anchor="middle" font-weight="700">r--</text>
+<text x="805" y="85" font-size="54" fill="#ef8a73" text-anchor="middle" font-weight="700">---</text>
+</g>
+<path d="M120.0 105L120.0 137" stroke="#5fb49c" stroke-width="3" fill="none" marker-end="url(#g)"/>
+<rect x="45" y="140" width="150" height="115" rx="10" fill="#1c3a33" stroke="#b9cbc4" stroke-width="3"/>
+<text x="120.0" y="180.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Tipo</text>
+<text x="120.0" y="205.5" font-size="17" fill="#b9cbc4" text-anchor="middle">- file</text>
+<text x="120.0" y="230.5" font-size="17" fill="#b9cbc4" text-anchor="middle">d cartella</text>
+<path d="M325.0 105L325.0 137" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<rect x="215" y="140" width="220" height="115" rx="10" fill="#1c3a33" stroke="#ffc145" stroke-width="3"/>
+<text x="325.0" y="180.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Proprietario</text>
+<text x="325.0" y="205.5" font-size="17" fill="#b9cbc4" text-anchor="middle">anna</text>
+<text x="325.0" y="230.5" font-size="17" fill="#b9cbc4" text-anchor="middle">legge e modifica</text>
+<text x="325.0" y="295" font-size="24" fill="#ffc145" text-anchor="middle" font-weight="700">4+2 = 6</text>
+<path d="M565.0 105L565.0 137" stroke="#5fb49c" stroke-width="3" fill="none" marker-end="url(#g)"/>
+<rect x="455" y="140" width="220" height="115" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="565.0" y="180.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Gruppo</text>
+<text x="565.0" y="205.5" font-size="17" fill="#b9cbc4" text-anchor="middle">progetto</text>
+<text x="565.0" y="230.5" font-size="17" fill="#b9cbc4" text-anchor="middle">legge soltanto</text>
+<text x="565.0" y="295" font-size="24" fill="#5fb49c" text-anchor="middle" font-weight="700">4</text>
+<path d="M805.0 105L805.0 137" stroke="#ef8a73" stroke-width="3" fill="none" marker-end="url(#r)"/>
+<rect x="695" y="140" width="220" height="115" rx="10" fill="#1c3a33" stroke="#ef8a73" stroke-width="3"/>
+<text x="805.0" y="180.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Altri</text>
+<text x="805.0" y="205.5" font-size="17" fill="#b9cbc4" text-anchor="middle">tutti gli altri</text>
+<text x="805.0" y="230.5" font-size="17" fill="#b9cbc4" text-anchor="middle">nessun accesso</text>
+<text x="805.0" y="295" font-size="24" fill="#ef8a73" text-anchor="middle" font-weight="700">0</text>
+</g>
+</svg>

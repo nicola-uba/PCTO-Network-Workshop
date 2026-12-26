@@ -153,9 +153,131 @@ Su Linux i programmi si installano da un archivio controllato, il **repository**
 
 Un **servizio** è un programma che lavora in sottofondo, senza che nessuno abbia fatto l'accesso. In Ubuntu li gestisce `systemd`, attraverso il comando `systemctl`: può avviarli, fermarli, mostrarne lo stato e farli partire all'accensione.
 
-### Permessi
+### Utenti, gruppi e permessi
 
-Ogni file ha un proprietario e delle regole su chi può leggerlo, modificarlo o eseguirlo. Servono a limitare i danni: se un programma viene violato, può toccare solo i file a cui il suo utente ha accesso. Per questo ogni servizio dovrebbe avere un utente dedicato.
+Su un server lavorano molti utenti: persone, ma anche programmi. I permessi stabiliscono **chi può fare che cosa con ogni file**. Servono a proteggere i dati e a limitare i danni: se un programma viene violato, può toccare solo i file a cui il suo utente ha accesso. Per questo ogni servizio dovrebbe avere un utente dedicato.
+
+#### Proprietario, gruppo e altri
+
+Per ogni file Linux divide il mondo in tre categorie:
+
+- il **proprietario**, di solito chi ha creato il file;
+- il **gruppo**, un insieme di utenti che condividono gli stessi permessi;
+- gli **altri**, cioè tutti quelli che restano.
+
+Pensate alla scuola. Il registro di una classe appartiene a un docente (il proprietario), i docenti della classe possono consultarlo (il gruppo), chi passa in corridoio no (gli altri).
+
+I gruppi evitano di assegnare i permessi a una persona per volta. Quando arriva un nuovo collega basta aggiungerlo al gruppo giusto e può subito usare tutto ciò che gli serve. Quando se ne va, basta toglierlo.
+
+Un utente può appartenere a più gruppi: ne ha uno **principale**, assegnato ai file che crea, e altri **secondari**. In Ubuntu ogni nuovo utente riceve un gruppo principale con il suo stesso nome.
+
+#### Leggere, scrivere, eseguire
+
+I permessi sono tre, indicati da una lettera. Su file e cartelle hanno un significato un po' diverso:
+
+| Permesso | Su un file | Su una cartella |
+|---|---|---|
+| `r` (*read*) | leggerne il contenuto | vedere l'elenco dei file |
+| `w` (*write*) | modificarlo | creare, rinominare e cancellare file al suo interno |
+| `x` (*execute*) | eseguirlo come programma | entrarci e raggiungere ciò che contiene |
+
+Un fatto che sorprende molti: per **cancellare** un file di norma conta il permesso `w` sulla **cartella** che lo contiene, non quello sul file.
+
+#### Come si leggono
+
+Il comando `ls -l` mostra i permessi all'inizio di ogni riga:
+
+```text
+-rw-r----- 1 anna progetto 19 Dec 26 16:35 appunti.txt
+```
+
+Dopo i permessi e un numero che qui non ci serve, ci sono il proprietario (`anna`) e il gruppo (`progetto`). I primi dieci caratteri si leggono a blocchi:
+
+![Tipo di file, poi tre lettere ciascuno per proprietario, gruppo e altri](../assets/permessi.svg)
+
+Un trattino al posto di una lettera significa che quel permesso manca. Qui Anna legge e modifica, chi è nel gruppo `progetto` legge soltanto, tutti gli altri non vedono nulla.
+
+Linux applica **una sola** categoria, la prima che corrisponde: proprietario, poi gruppo, poi altri.
+
+#### I permessi con i numeri
+
+Spesso i permessi si scrivono con tre cifre: la prima per il proprietario, la seconda per il gruppo, la terza per gli altri. Ogni cifra è una somma: `r` vale 4, `w` vale 2, `x` vale 1.
+
+| Numero | Lettere | Uso tipico |
+|---|---|---|
+| `600` | `rw-------` | segreti: chiavi private, file `.env` |
+| `640` | `rw-r-----` | file che il gruppo può leggere |
+| `644` | `rw-r--r--` | file normali, leggibili da tutti |
+| `750` | `rwxr-x---` | cartelle riservate a proprietario e gruppo |
+| `755` | `rwxr-xr-x` | programmi e cartelle accessibili a tutti |
+
+> [!WARNING]
+> Quando qualcosa non funziona troverete chi consiglia `chmod 777`, che permette tutto a tutti. **Non fatelo**: nasconde il problema e permette a qualsiasi utente di modificare i vostri file. Cercate invece a quale utente o gruppo manca il permesso.
+
+#### I comandi
+
+| Comando | A cosa serve |
+|---|---|
+| `whoami` | dice con quale utente state lavorando |
+| `groups` | elenca i vostri gruppi |
+| `ls -l` | mostra permessi, proprietario e gruppo |
+| `chmod 640 file` | cambia i permessi |
+| `sudo chown anna file` | cambia il proprietario |
+| `sudo chown anna:progetto file` | cambia proprietario e gruppo insieme |
+| `sudo groupadd progetto` | crea un gruppo |
+| `sudo usermod -aG progetto anna` | aggiunge Anna al gruppo |
+
+Nell'ultimo comando la `a` di `-aG` è importante: significa *aggiungi*. Senza, l'utente verrebbe **tolto** da tutti gli altri gruppi secondari. In Ubuntu può usare `sudo` chi appartiene al gruppo `sudo`: dimenticando la `a` potreste perdere i permessi di amministratore.
+
+I nuovi gruppi valgono dal prossimo accesso: se siete già collegati, uscite e rientrate.
+
+`root` non è fermato da questi permessi: può leggere e modificare quasi tutto. È uno dei motivi per cui non si lavora sempre come `root`.
+
+#### Provate voi
+
+Da fare nella VM del [progetto 1](../progetti/01-homeserver-proxmox.md), non sul server Proxmox. Create tre utenti e un gruppo a cui appartengono solo Anna e Luca:
+
+```bash
+sudo useradd anna
+sudo useradd luca
+sudo useradd marco
+sudo groupadd progetto
+sudo usermod -aG progetto anna
+sudo usermod -aG progetto luca
+```
+
+Create una cartella con un file, assegnatela al gruppo e impostate i permessi:
+
+```bash
+sudo mkdir /srv/progetto
+echo "Appunti del gruppo" | sudo tee /srv/progetto/appunti.txt
+sudo chown -R anna:progetto /srv/progetto
+sudo chmod 750 /srv/progetto
+sudo chmod 640 /srv/progetto/appunti.txt
+```
+
+Con `sudo -u nome` eseguite un comando come se foste quell'utente. **Prima di ogni prova scrivete che cosa vi aspettate**:
+
+```bash
+sudo -u luca cat /srv/progetto/appunti.txt
+sudo -u marco cat /srv/progetto/appunti.txt
+echo "Aggiunta" | sudo -u luca tee -a /srv/progetto/appunti.txt
+echo "Aggiunta" | sudo -u anna tee -a /srv/progetto/appunti.txt
+```
+
+Luca legge ma non può scrivere, Marco non può nemmeno leggere, Anna può fare entrambe le cose. Quale permesso cambiereste per far scrivere anche Luca?
+
+Non fatevi ingannare: `tee` mostra la parola "Aggiunta" anche quando non riesce a salvarla. Conta il messaggio `Permission denied`.
+
+Alla fine eliminate utenti, gruppo e cartella di prova. `rm -r` cancella senza cestino: controllate bene il percorso prima di premere Invio.
+
+```bash
+sudo userdel anna
+sudo userdel luca
+sudo userdel marco
+sudo groupdel progetto
+sudo rm -r /srv/progetto
+```
 
 ### Log
 
@@ -183,3 +305,5 @@ Lo snapshot resta legato al disco originale: se il disco si guasta, spariscono e
 5. Quali di questi indirizzi sono privati: `10.4.0.1`, `172.32.0.1`, `192.168.5.9`?
 6. Un sito gira su una VM. Perché aprendo `http://127.0.0.1` dal vostro PC non lo vedete?
 7. PC e telefono sono collegati allo stesso router. Un sito vede due indirizzi diversi o uno solo? Perché?
+8. Un file ha permessi `640`. Che cosa può fare chi appartiene al gruppo? E tutti gli altri?
+9. Che cosa rischiate scrivendo `usermod -G` invece di `usermod -aG`?
