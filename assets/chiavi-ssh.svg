@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" role="img" aria-label="La chiave privata resta sul PC, quella pubblica viene copiata sul server">
+<defs><marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc145"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fb49c"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ef8a73"/></marker></defs>
+<rect width="960" height="340" rx="16" fill="#10231f"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<rect x="30" y="40" width="330" height="250" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="195.0" y="70" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Il tuo PC</text>
+<rect x="55" y="90" width="280" height="75" rx="10" fill="#1c3a33" stroke="#ef8a73" stroke-width="3"/>
+<text x="195.0" y="122.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Chiave privata</text>
+<text x="195.0" y="147.5" font-size="17" fill="#b9cbc4" text-anchor="middle">non esce mai da qui</text>
+<rect x="55" y="190" width="280" height="75" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="195.0" y="222.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Chiave pubblica</text>
+<text x="195.0" y="247.5" font-size="17" fill="#b9cbc4" text-anchor="middle">si può copiare</text>
+<rect x="600" y="40" width="330" height="250" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="765.0" y="70" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Server</text>
+<rect x="625" y="190" width="280" height="75" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="765.0" y="222.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Chiave pubblica</text>
+<text x="765.0" y="247.5" font-size="17" fill="#b9cbc4" text-anchor="middle">in authorized_keys</text>
+<path d="M338 227L622 227" stroke="#5fb49c" stroke-width="3" fill="none" marker-end="url(#g)"/>
+<text x="480.0" y="255.0" font-size="17" fill="#b9cbc4" text-anchor="middle">copia, una volta sola</text>
+<path d="M338 127L622 127" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<text x="480.0" y="115.0" font-size="17" fill="#ffc145" text-anchor="middle">dimostra di averla</text>
+<text x="765" y="133" font-size="18" fill="#f4f1e6" text-anchor="middle">concede l'accesso</text>
+</g>
+</svg>

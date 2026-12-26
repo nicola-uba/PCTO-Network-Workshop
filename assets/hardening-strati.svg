@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-label="Quattro strati di protezione: aggiornamenti, firewall, chiavi SSH e Fail2ban attorno al server">
+<defs><marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc145"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fb49c"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ef8a73"/></marker></defs>
+<rect width="960" height="330" rx="16" fill="#10231f"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="480" y="42" font-size="22" fill="#ffc145" text-anchor="middle" font-weight="700">Se uno strato cede, resta il successivo</text>
+<rect x="20" y="95" width="165" height="130" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="102.5" y="143.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Aggiornamenti</text>
+<text x="102.5" y="168.0" font-size="17" fill="#b9cbc4" text-anchor="middle">chiudono le</text>
+<text x="102.5" y="193.0" font-size="17" fill="#b9cbc4" text-anchor="middle">falle note</text>
+<rect x="205" y="95" width="165" height="130" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="287.5" y="143.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Firewall</text>
+<text x="287.5" y="168.0" font-size="17" fill="#b9cbc4" text-anchor="middle">apre solo le</text>
+<text x="287.5" y="193.0" font-size="17" fill="#b9cbc4" text-anchor="middle">porte utili</text>
+<rect x="390" y="95" width="165" height="130" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="472.5" y="143.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Chiavi SSH</text>
+<text x="472.5" y="168.0" font-size="17" fill="#b9cbc4" text-anchor="middle">niente password</text>
+<text x="472.5" y="193.0" font-size="17" fill="#b9cbc4" text-anchor="middle">da indovinare</text>
+<rect x="575" y="95" width="165" height="130" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="657.5" y="143.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Fail2ban</text>
+<text x="657.5" y="168.0" font-size="17" fill="#b9cbc4" text-anchor="middle">blocca chi</text>
+<text x="657.5" y="193.0" font-size="17" fill="#b9cbc4" text-anchor="middle">insiste</text>
+<rect x="775" y="95" width="165" height="130" rx="10" fill="#1c3a33" stroke="#ffc145" stroke-width="3"/>
+<text x="857.5" y="155.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Server</text>
+<text x="857.5" y="180.0" font-size="17" fill="#b9cbc4" text-anchor="middle">dati e servizi</text>
+<path d="M743 160L772 160" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<text x="480" y="285" font-size="18" fill="#b9cbc4" text-anchor="middle">Prima si misura, poi si protegge, infine si misura di nuovo</text>
+</g>
+</svg>

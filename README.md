@@ -14,7 +14,7 @@ In ogni fase trovate prima **la spiegazione**, poi la parte **In pratica**, con 
 
 ### 1. HomeServer con Proxmox VE
 
-Trasformate un PC in un server di virtualizzazione e create le prime macchine virtuali e i primi container. È la base per i progetti 3 e 4.
+Trasformate un PC in un server di virtualizzazione e create le prime macchine virtuali e i primi container. È la base per i progetti 3, 4, 6 e 7.
 
 **Difficoltà:** base · [Concetti da capire prima](concetti/01-server-reti-linux.md) · [Vai alla guida →](progetti/01-homeserver-proxmox.md)
 
@@ -41,6 +41,18 @@ Installate e amministrate un server per PC e uno per telefoni su macchine virtua
 Aggiungete al gioco un oggetto, un blocco e un comportamento inventati da voi.
 
 **Difficoltà:** avanzata · [Concetti da capire prima](concetti/05-java-mod.md) · [Vai alla guida →](progetti/05-mod-minecraft.md)
+
+### 6. DNS con blocco della pubblicità
+
+Create un server DNS con AdGuard Home, osservate quante richieste nasconde una pagina web e bloccate quelle pubblicitarie.
+
+**Difficoltà:** base · [Concetti da capire prima](concetti/06-dns-filtro.md) · [Vai alla guida →](progetti/06-dns-blocco-pubblicita.md)
+
+### 7. Hardening di un server Linux
+
+Proteggete un server con chiavi SSH, firewall e Fail2ban e dimostrate il risultato con un controllo prima e dopo.
+
+**Difficoltà:** intermedia · [Concetti da capire prima](concetti/07-hardening-linux.md) · [Vai alla guida →](progetti/07-hardening-linux.md)
 
 ## Come lavorare
 
