@@ -36,7 +36,30 @@ L'indirizzo IP identifica un dispositivo nella rete, come il numero civico ident
 - Un indirizzo **dinamico** viene assegnato dal router attraverso il servizio **DHCP** e può cambiare.
 - Un indirizzo **statico** viene scelto da noi e resta fisso. Per un server serve questo: se cambiasse, i client non lo troverebbero più.
 
-Gli indirizzi che iniziano con `192.168.` o `10.` sono **privati**: valgono solo dentro la rete locale. Per questo la rete di casa vostra e quella di un amico possono usare gli stessi numeri.
+### Indirizzi privati
+
+Alcuni indirizzi sono **privati**: valgono solo dentro la rete locale e non si possono raggiungere direttamente da Internet. Per questo la rete di casa vostra e quella di un amico possono usare gli stessi numeri. Sono divisi in tre gruppi:
+
+| Da | A | Forma breve | Dove si trovano spesso |
+|---|---|---|---|
+| `10.0.0.0` | `10.255.255.255` | `10.0.0.0/8` | grandi reti, come quelle aziendali |
+| `172.16.0.0` | `172.31.255.255` | `172.16.0.0/12` | reti aziendali e reti virtuali, per esempio quelle di Docker |
+| `192.168.0.0` | `192.168.255.255` | `192.168.0.0/16` | reti di casa e piccoli uffici |
+
+Attenzione al secondo gruppo: `172.20.0.5` è privato, `172.40.0.5` no, perché il secondo numero deve essere compreso tra 16 e 31. Il numero dopo la barra è la maschera di rete, spiegata più avanti.
+
+### 127.0.0.1: il computer stesso
+
+`127.0.0.1` è un indirizzo speciale: indica **il computer che state usando**. Si chiama *loopback* e ha anche un nome, `localhost`. I dati inviati lì non escono mai sulla rete: è come spedire una lettera a sé stessi.
+
+È riservato a questo scopo tutto il gruppo `127.0.0.0/8`, cioè gli indirizzi da `127.0.0.0` a `127.255.255.255`, ma in pratica si usa quasi sempre `127.0.0.1`.
+
+Serve soprattutto in due casi:
+
+- **provare un servizio** sullo stesso computer su cui gira, senza coinvolgere la rete;
+- **proteggere un servizio**: se un programma ascolta solo su `127.0.0.1`, gli altri computer non possono collegarsi. Si fa spesso con i database.
+
+Attenzione: ogni macchina ha il proprio `127.0.0.1`. Se lo scrivete nel browser del vostro PC raggiungete il PC, non il server. Se lo usate dentro una VM, raggiungete la VM.
 
 ## Maschera di rete
 
@@ -138,3 +161,5 @@ Lo snapshot resta legato al disco originale: se il disco si guasta, spariscono e
 2. Un PC raggiunge i computer vicini ma non Internet. Che cosa controllate?
 3. Dovete far girare Windows su Proxmox: VM o container? Perché?
 4. Che differenza c'è tra `apt update` e `apt upgrade`?
+5. Quali di questi indirizzi sono privati: `10.4.0.1`, `172.32.0.1`, `192.168.5.9`?
+6. Un sito gira su una VM. Perché aprendo `http://127.0.0.1` dal vostro PC non lo vedete?
