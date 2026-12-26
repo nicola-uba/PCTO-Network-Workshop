@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-label="Un server con un solo indirizzo IP e tre porte che portano a servizi diversi">
+<defs><marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc145"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fb49c"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ef8a73"/></marker></defs>
+<rect width="960" height="300" rx="16" fill="#10231f"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<rect x="40" y="110" width="220" height="80" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="150.0" y="145.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Il tuo PC</text>
+<text x="150.0" y="170.0" font-size="17" fill="#b9cbc4" text-anchor="middle">chi chiede</text>
+<rect x="520" y="20" width="400" height="260" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="720.0" y="50" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Server 192.168.1.10</text>
+<rect x="540" y="65" width="90" height="55" rx="10" fill="#1c3a33" stroke="#ffc145" stroke-width="3"/>
+<text x="585.0" y="99.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">22</text>
+<text x="645" y="99" font-size="18" fill="#f4f1e6" text-anchor="start">SSH: amministrazione</text>
+<path d="M263 150L537 92" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<rect x="540" y="135" width="90" height="55" rx="10" fill="#1c3a33" stroke="#ffc145" stroke-width="3"/>
+<text x="585.0" y="169.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">443</text>
+<text x="645" y="169" font-size="18" fill="#f4f1e6" text-anchor="start">HTTPS: sito web</text>
+<path d="M263 150L537 162" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<rect x="540" y="205" width="90" height="55" rx="10" fill="#1c3a33" stroke="#ffc145" stroke-width="3"/>
+<text x="585.0" y="239.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">25565</text>
+<text x="645" y="239" font-size="18" fill="#f4f1e6" text-anchor="start">Minecraft Java</text>
+<path d="M263 150L537 232" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+</g>
+</svg>

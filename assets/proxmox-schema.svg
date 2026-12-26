@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" role="img" aria-label="Dentro il server Proxmox, VM e container sono collegati al bridge vmbr0, che porta al router">
+<defs><marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc145"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fb49c"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ef8a73"/></marker></defs>
+<rect width="960" height="400" rx="16" fill="#10231f"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<rect x="30" y="170" width="190" height="75" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="125.0" y="202.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Router</text>
+<text x="125.0" y="227.5" font-size="17" fill="#b9cbc4" text-anchor="middle">192.168.1.1</text>
+<rect x="300" y="20" width="630" height="360" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="615.0" y="50" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Server Proxmox: 192.168.1.10</text>
+<rect x="340" y="170" width="170" height="75" rx="10" fill="#1c3a33" stroke="#ffc145" stroke-width="3"/>
+<text x="425.0" y="202.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">vmbr0</text>
+<text x="425.0" y="227.5" font-size="17" fill="#b9cbc4" text-anchor="middle">switch virtuale</text>
+<rect x="640" y="75" width="260" height="80" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="770.0" y="110.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">VM ubuntu-vm</text>
+<text x="770.0" y="135.0" font-size="17" fill="#b9cbc4" text-anchor="middle">192.168.1.11</text>
+<rect x="640" y="260" width="260" height="80" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="770.0" y="295.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Container ubuntu-ct</text>
+<text x="770.0" y="320.0" font-size="17" fill="#b9cbc4" text-anchor="middle">192.168.1.12</text>
+<path d="M223 207L337 207" stroke="#5fb49c" stroke-width="3" fill="none" marker-end="url(#g)" marker-start="url(#g)"/>
+<text x="260.0" y="195.0" font-size="17" fill="#b9cbc4" text-anchor="middle">cavo</text>
+<path d="M513 195L637 115" stroke="#5fb49c" stroke-width="3" fill="none" marker-end="url(#g)" marker-start="url(#g)"/>
+<path d="M513 220L637 300" stroke="#5fb49c" stroke-width="3" fill="none" marker-end="url(#g)" marker-start="url(#g)"/>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-label="Lo snapshot sta sullo stesso disco, il backup va su un altro disco">
+<defs><marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc145"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fb49c"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ef8a73"/></marker></defs>
+<rect width="960" height="330" rx="16" fill="#10231f"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="235" y="38" font-size="22" fill="#ffc145" text-anchor="middle" font-weight="700">Snapshot</text>
+<text x="725" y="38" font-size="22" fill="#ffc145" text-anchor="middle" font-weight="700">Backup</text>
+<rect x="30" y="55" width="410" height="170" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="235.0" y="85" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Disco del server</text>
+<rect x="50" y="115" width="170" height="80" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="135.0" y="162.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">VM</text>
+<rect x="250" y="115" width="170" height="80" rx="10" fill="#1c3a33" stroke="#ffc145" stroke-width="3"/>
+<text x="335.0" y="150.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Snapshot</text>
+<text x="335.0" y="175.0" font-size="17" fill="#b9cbc4" text-anchor="middle">stato di ieri</text>
+<rect x="520" y="55" width="190" height="170" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="615.0" y="85" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Disco del server</text>
+<rect x="535" y="115" width="160" height="80" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="615.0" y="162.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">VM</text>
+<rect x="790" y="55" width="150" height="170" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="865.0" y="85" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Altro disco</text>
+<rect x="800" y="115" width="130" height="80" rx="10" fill="#1c3a33" stroke="#ffc145" stroke-width="3"/>
+<text x="865.0" y="162.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Copia</text>
+<path d="M713 155L787 155" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<text x="235" y="265" font-size="18" fill="#f4f1e6" text-anchor="middle">Veloce per annullare un errore.</text>
+<text x="235" y="292" font-size="18" fill="#ef8a73" text-anchor="middle">Se il disco si rompe, perdi tutto.</text>
+<text x="725" y="265" font-size="18" fill="#f4f1e6" text-anchor="middle">Più lento e occupa più spazio.</text>
+<text x="725" y="292" font-size="18" fill="#5fb49c" text-anchor="middle">Se il disco si rompe, la copia resta.</text>
+</g>
+</svg>

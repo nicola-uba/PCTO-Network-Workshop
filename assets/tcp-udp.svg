@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-label="TCP conferma ogni pacchetto, UDP li invia senza attendere conferma">
+<defs><marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc145"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fb49c"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ef8a73"/></marker></defs>
+<rect width="960" height="330" rx="16" fill="#10231f"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="245" y="38" font-size="21" fill="#ffc145" text-anchor="middle" font-weight="700">TCP: come una raccomandata</text>
+<rect x="30" y="65" width="120" height="190" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="90.0" y="167.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Client</text>
+<rect x="340" y="65" width="120" height="190" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="400.0" y="167.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Server</text>
+<path d="M153 95L337 95" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<text x="245.0" y="87.0" font-size="17" fill="#ffc145" text-anchor="middle">dato 1</text>
+<path d="M337 111L153 111" stroke="#5fb49c" stroke-width="3" fill="none" marker-end="url(#g)" stroke-dasharray="7 6"/>
+<path d="M153 150L337 150" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<text x="245.0" y="142.0" font-size="17" fill="#ffc145" text-anchor="middle">dato 2</text>
+<path d="M337 166L153 166" stroke="#5fb49c" stroke-width="3" fill="none" marker-end="url(#g)" stroke-dasharray="7 6"/>
+<path d="M153 205L337 205" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<text x="245.0" y="197.0" font-size="17" fill="#ffc145" text-anchor="middle">dato 3</text>
+<path d="M337 221L153 221" stroke="#5fb49c" stroke-width="3" fill="none" marker-end="url(#g)" stroke-dasharray="7 6"/>
+<text x="715" y="38" font-size="21" fill="#ffc145" text-anchor="middle" font-weight="700">UDP: come una diretta</text>
+<rect x="500" y="65" width="120" height="190" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="560.0" y="167.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Client</text>
+<rect x="810" y="65" width="120" height="190" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="870.0" y="167.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Server</text>
+<path d="M623 95L807 95" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<text x="715.0" y="87.0" font-size="17" fill="#ffc145" text-anchor="middle">dato 1</text>
+<path d="M623 150L715 150" stroke="#ef8a73" stroke-width="3" fill="none" marker-end="url(#r)"/>
+<text x="669.0" y="142.0" font-size="17" fill="#ef8a73" text-anchor="middle">dato 2</text>
+<text x="760" y="156" font-size="17" fill="#ef8a73" text-anchor="middle">perso</text>
+<path d="M623 205L807 205" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<text x="715.0" y="197.0" font-size="17" fill="#ffc145" text-anchor="middle">dato 3</text>
+<text x="245" y="295" font-size="18" fill="#5fb49c" text-anchor="middle">Arriva tutto, in ordine</text>
+<text x="715" y="295" font-size="18" fill="#b9cbc4" text-anchor="middle">Più rapido, ma qualcosa si può perdere</text>
+</g>
+</svg>

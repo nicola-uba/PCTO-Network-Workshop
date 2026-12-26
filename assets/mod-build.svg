@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" role="img" aria-label="Gradle trasforma codice e risorse in un file jar da mettere nella cartella mods">
+<defs><marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc145"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fb49c"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ef8a73"/></marker></defs>
+<rect width="960" height="250" rx="16" fill="#10231f"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<rect x="25" y="25" width="220" height="75" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="135.0" y="69.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Codice Java</text>
+<rect x="25" y="145" width="220" height="75" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="135.0" y="177.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Risorse</text>
+<text x="135.0" y="202.5" font-size="17" fill="#b9cbc4" text-anchor="middle">texture, nomi, ricette</text>
+<rect x="350" y="75" width="180" height="95" rx="10" fill="#1c3a33" stroke="#ffc145" stroke-width="3"/>
+<text x="440.0" y="117.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Gradle</text>
+<text x="440.0" y="142.5" font-size="17" fill="#b9cbc4" text-anchor="middle">build</text>
+<rect x="620" y="75" width="130" height="95" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="685.0" y="117.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">.jar</text>
+<text x="685.0" y="142.5" font-size="17" fill="#b9cbc4" text-anchor="middle">la mod</text>
+<rect x="820" y="75" width="120" height="95" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="880.0" y="117.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">mods</text>
+<text x="880.0" y="142.5" font-size="17" fill="#b9cbc4" text-anchor="middle">cartella</text>
+<path d="M248 65L347 105" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<path d="M248 180L347 140" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<path d="M533 122L617 122" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<path d="M753 122L817 122" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+</g>
+</svg>

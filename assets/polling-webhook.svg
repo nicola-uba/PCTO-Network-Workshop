@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-label="Nel long polling è il bot a chiamare Telegram, nel webhook è Telegram a chiamare il bot">
+<defs><marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc145"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fb49c"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ef8a73"/></marker></defs>
+<rect width="960" height="330" rx="16" fill="#10231f"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="250" y="38" font-size="22" fill="#ffc145" text-anchor="middle" font-weight="700">Long polling (usato qui)</text>
+<text x="715" y="38" font-size="22" fill="#ffc145" text-anchor="middle" font-weight="700">Webhook</text>
+<rect x="30" y="70" width="430" height="70" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="245.0" y="112.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Telegram</text>
+<rect x="30" y="205" width="430" height="70" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="245.0" y="235.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Bot</text>
+<text x="245.0" y="260.0" font-size="17" fill="#b9cbc4" text-anchor="middle">il bot chiede</text>
+<path d="M160 202L160 143" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<text x="180" y="179" font-size="18" fill="#ffc145" text-anchor="start">Novità?</text>
+<rect x="500" y="70" width="430" height="70" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="715.0" y="112.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Telegram</text>
+<rect x="500" y="205" width="430" height="70" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="715.0" y="235.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Bot</text>
+<text x="715.0" y="260.0" font-size="17" fill="#b9cbc4" text-anchor="middle">il bot aspetta</text>
+<path d="M630 143L630 202" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<text x="650" y="179" font-size="18" fill="#ffc145" text-anchor="start">C'è un messaggio!</text>
+<text x="245" y="308" font-size="18" fill="#5fb49c" text-anchor="middle">Nessuna porta da aprire</text>
+<text x="715" y="308" font-size="18" fill="#ef8a73" text-anchor="middle">Serve un indirizzo pubblico in HTTPS</text>
+</g>
+</svg>

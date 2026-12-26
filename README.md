@@ -1,2 +1,49 @@
-# PCTO-Network-Workshop
-Configurazione di un Gateway 
+<p align="center">
+  <img src="assets/banner.svg" alt="PCTO Network Workshop: progetti pratici di informatica per studenti" width="100%">
+</p>
+
+# PCTO Network Workshop
+
+Benvenuti! Qui trovate i progetti pratici per gli studenti che svolgono da noi il PCTO (alternanza scuola-lavoro).
+
+**Non serve essere già esperti.** Ogni guida spiega che cosa state facendo, perché lo fate e come capire se funziona. Le parole nuove sono raccontate con parole semplici nei documenti sui concetti.
+
+Le guide descrivono **il procedimento, non la soluzione pronta**: configurazioni e programmi li scrivete voi, con l'aiuto della documentazione e del tutor. Sbagliare fa parte del percorso.
+
+## Progetti
+
+### 1. HomeServer con Proxmox VE
+
+Trasformate un PC in un server di virtualizzazione e create le prime macchine virtuali e i primi container. È la base per i progetti 3 e 4.
+
+**Difficoltà:** base · [Concetti da capire prima](concetti/01-server-reti-linux.md) · [Vai alla guida →](progetti/01-homeserver-proxmox.md)
+
+### 2. Bot Telegram in Python
+
+Progettate un bot che risponde ai comandi, usa dati presi da Internet e resta sempre acceso su un server.
+
+**Difficoltà:** base · [Concetti da capire prima](concetti/02-api-bot.md) · [Vai alla guida →](progetti/02-bot-telegram.md)
+
+### 3. Server web, HTTPS, reverse proxy e WAF
+
+Pubblicate più siti dietro un unico server, proteggeteli con certificati autofirmati e Let's Encrypt e bloccate gli attacchi più comuni.
+
+**Difficoltà:** intermedia · [Concetti da capire prima](concetti/03-web-https-sicurezza.md) · [Vai alla guida →](progetti/03-web-server-reverse-proxy.md)
+
+### 4. Server Minecraft Java e Bedrock
+
+Installate e amministrate un server per PC e uno per telefoni su macchine virtuali Linux, con backup e avvio automatico.
+
+**Difficoltà:** intermedia · [Concetti da capire prima](concetti/04-server-di-gioco.md) · [Vai alla guida →](progetti/04-server-minecraft.md)
+
+### 5. Mod in Java per Minecraft
+
+Aggiungete al gioco un oggetto, un blocco e un comportamento inventati da voi.
+
+**Difficoltà:** avanzata · [Concetti da capire prima](concetti/05-java-mod.md) · [Vai alla guida →](progetti/05-mod-minecraft.md)
+
+## Come lavorare
+
+1. Leggete i concetti, poi tutta la guida, prima di iniziare.
+2. Tenete un diario: che cosa avete fatto, che cosa non ha funzionato e come avete risolto.
+3. Completate la verifica finale e mostrate il risultato al tutor.

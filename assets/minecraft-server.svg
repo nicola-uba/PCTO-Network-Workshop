@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" role="img" aria-label="Il PC si collega al server Java, il telefono al server Bedrock, su due VM dello stesso Proxmox">
+<defs><marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc145"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fb49c"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ef8a73"/></marker></defs>
+<rect width="960" height="340" rx="16" fill="#10231f"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<rect x="25" y="65" width="200" height="80" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="125.0" y="100.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">PC</text>
+<text x="125.0" y="125.0" font-size="17" fill="#b9cbc4" text-anchor="middle">Java Edition</text>
+<rect x="25" y="215" width="200" height="80" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="125.0" y="250.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Telefono</text>
+<text x="125.0" y="275.0" font-size="17" fill="#b9cbc4" text-anchor="middle">Bedrock Edition</text>
+<rect x="500" y="20" width="430" height="300" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="715.0" y="50" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Server Proxmox</text>
+<rect x="540" y="65" width="350" height="85" rx="10" fill="#1c3a33" stroke="#ffc145" stroke-width="3"/>
+<text x="715.0" y="102.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">VM Java</text>
+<text x="715.0" y="127.5" font-size="17" fill="#b9cbc4" text-anchor="middle">server.jar + Java 25</text>
+<rect x="540" y="210" width="350" height="85" rx="10" fill="#1c3a33" stroke="#ffc145" stroke-width="3"/>
+<text x="715.0" y="247.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">VM Bedrock</text>
+<text x="715.0" y="272.5" font-size="17" fill="#b9cbc4" text-anchor="middle">bedrock_server</text>
+<path d="M228 105L537 105" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<text x="367.5" y="93.0" font-size="17" fill="#ffc145" text-anchor="middle">porta 25565 TCP</text>
+<path d="M228 255L537 255" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<text x="367.5" y="243.0" font-size="17" fill="#ffc145" text-anchor="middle">porta 19132 TCP e UDP</text>
+</g>
+</svg>

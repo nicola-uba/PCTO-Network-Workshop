@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" role="img" aria-label="Il client disegna e raccoglie i comandi, il server decide che cosa succede">
+<defs><marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc145"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fb49c"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ef8a73"/></marker></defs>
+<rect width="960" height="290" rx="16" fill="#10231f"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<rect x="30" y="45" width="300" height="190" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="180.0" y="111.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Client</text>
+<text x="180.0" y="136.0" font-size="17" fill="#b9cbc4" text-anchor="middle">mostra la grafica</text>
+<text x="180.0" y="161.0" font-size="17" fill="#b9cbc4" text-anchor="middle">riproduce i suoni</text>
+<text x="180.0" y="186.0" font-size="17" fill="#b9cbc4" text-anchor="middle">legge tastiera e mouse</text>
+<rect x="630" y="45" width="300" height="190" rx="10" fill="#1c3a33" stroke="#ffc145" stroke-width="3"/>
+<text x="780.0" y="111.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Server</text>
+<text x="780.0" y="136.0" font-size="17" fill="#b9cbc4" text-anchor="middle">decide le regole</text>
+<text x="780.0" y="161.0" font-size="17" fill="#b9cbc4" text-anchor="middle">gestisce mondo e oggetti</text>
+<text x="780.0" y="186.0" font-size="17" fill="#b9cbc4" text-anchor="middle">salva i dati</text>
+<path d="M333 110L627 110" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<text x="480.0" y="98.0" font-size="17" fill="#ffc145" text-anchor="middle">"Ho usato la gemma"</text>
+<path d="M627 175L333 175" stroke="#5fb49c" stroke-width="3" fill="none" marker-end="url(#g)"/>
+<text x="480.0" y="203.0" font-size="17" fill="#b9cbc4" text-anchor="middle">"Ora hai velocità"</text>
+</g>
+</svg>

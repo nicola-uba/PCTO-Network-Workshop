@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" role="img" aria-label="La mod si appoggia a Fabric API e Fabric Loader, che la caricano dentro Minecraft">
+<defs><marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc145"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fb49c"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ef8a73"/></marker></defs>
+<rect width="960" height="380" rx="16" fill="#10231f"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<rect x="200" y="25" width="560" height="75" rx="10" fill="#1c3a33" stroke="#ffc145" stroke-width="3"/>
+<text x="480.0" y="57.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">La tua mod</text>
+<text x="480.0" y="82.5" font-size="17" fill="#b9cbc4" text-anchor="middle">oggetto, blocco, comportamento</text>
+<rect x="200" y="110" width="560" height="75" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="480.0" y="142.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Fabric API</text>
+<text x="480.0" y="167.5" font-size="17" fill="#b9cbc4" text-anchor="middle">strumenti pronti per chi crea mod</text>
+<rect x="200" y="195" width="560" height="75" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="480.0" y="227.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Fabric Loader</text>
+<text x="480.0" y="252.5" font-size="17" fill="#b9cbc4" text-anchor="middle">carica le mod all'avvio</text>
+<rect x="200" y="280" width="560" height="75" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="480.0" y="312.5" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Minecraft + Java 25</text>
+<text x="480.0" y="337.5" font-size="17" fill="#b9cbc4" text-anchor="middle">il gioco originale</text>
+</g>
+</svg>

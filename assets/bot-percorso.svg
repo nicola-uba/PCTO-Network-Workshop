@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" role="img" aria-label="Il messaggio passa dal telefono a Telegram, poi al bot, che interroga un servizio meteo">
+<defs><marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc145"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fb49c"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ef8a73"/></marker></defs>
+<rect width="960" height="290" rx="16" fill="#10231f"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<rect x="25" y="90" width="170" height="90" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="110.0" y="130.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Telefono</text>
+<text x="110.0" y="155.0" font-size="17" fill="#b9cbc4" text-anchor="middle">/meteo Bari</text>
+<rect x="275" y="90" width="180" height="90" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="365.0" y="130.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Telegram</text>
+<text x="365.0" y="155.0" font-size="17" fill="#b9cbc4" text-anchor="middle">fa da postino</text>
+<rect x="535" y="90" width="170" height="90" rx="10" fill="#1c3a33" stroke="#ffc145" stroke-width="3"/>
+<text x="620.0" y="130.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Il tuo bot</text>
+<text x="620.0" y="155.0" font-size="17" fill="#b9cbc4" text-anchor="middle">programma Python</text>
+<rect x="775" y="90" width="165" height="90" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="857.5" y="130.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">API meteo</text>
+<text x="857.5" y="155.0" font-size="17" fill="#b9cbc4" text-anchor="middle">dati in JSON</text>
+<path d="M198 115L272 115" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<text x="235.0" y="103.0" font-size="17" fill="#ffc145" text-anchor="middle">1</text>
+<path d="M458 115L532 115" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<text x="495.0" y="103.0" font-size="17" fill="#ffc145" text-anchor="middle">2</text>
+<path d="M708 115L772 115" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<text x="740.0" y="103.0" font-size="17" fill="#ffc145" text-anchor="middle">3</text>
+<path d="M772 155L708 155" stroke="#5fb49c" stroke-width="3" fill="none" marker-end="url(#g)"/>
+<text x="740.0" y="181.0" font-size="17" fill="#b9cbc4" text-anchor="middle">4</text>
+<path d="M532 155L458 155" stroke="#5fb49c" stroke-width="3" fill="none" marker-end="url(#g)"/>
+<text x="495.0" y="181.0" font-size="17" fill="#b9cbc4" text-anchor="middle">5</text>
+<path d="M272 155L198 155" stroke="#5fb49c" stroke-width="3" fill="none" marker-end="url(#g)"/>
+<text x="235.0" y="181.0" font-size="17" fill="#b9cbc4" text-anchor="middle">6</text>
+<text x="480" y="235" font-size="18" fill="#b9cbc4" text-anchor="middle">In giallo la domanda, in verde la risposta: "A Bari ci sono 18 gradi"</text>
+</g>
+</svg>
