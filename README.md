@@ -66,6 +66,12 @@ Create una rete con una finta pagina di accesso che spiega i rischi dei Wi-Fi ap
 
 **Difficoltà:** intermedia · [Concetti da capire prima](concetti/09-wifi-aperti.md) · [Vai alla guida →](progetti/09-portale-wifi.md)
 
+### 10. LED comandati dal telefono con ESP32
+
+Create una rete Wi-Fi e una pagina web con dei pulsanti che accendono LED veri, senza bisogno di Internet.
+
+**Difficoltà:** base · [Concetti da capire prima](concetti/08-esp32.md) · [Vai alla guida →](progetti/10-led-dal-telefono.md)
+
 ## Come lavorare
 
 1. Leggete i concetti, poi tutta la guida, prima di iniziare.

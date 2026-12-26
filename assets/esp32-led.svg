@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" role="img" aria-label="Tre LED collegati a GPIO 25, 26 e 27, ognuno con la sua resistenza, e a GND">
+<defs><marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc145"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fb49c"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ef8a73"/></marker></defs>
+<rect width="960" height="400" rx="16" fill="#10231f"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<rect x="40" y="30" width="230" height="340" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="155.0" y="60" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">ESP32</text>
+<text x="255" y="111" font-size="19" fill="#f4f1e6" text-anchor="end">GPIO 25</text>
+<path d="M270 105L390 105" stroke="#ef8a73" stroke-width="5" stroke-linecap="round"/><circle cx="270" cy="105" r="6" fill="#ef8a73"/><circle cx="390" cy="105" r="6" fill="#ef8a73"/>
+<rect x="390" y="85" width="130" height="40" rx="10" fill="#1c3a33" stroke="#f4f1e6" stroke-width="3"/>
+<text x="455.0" y="112.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">220 ohm</text>
+<path d="M520 105L640 105" stroke="#ef8a73" stroke-width="5" stroke-linecap="round"/><circle cx="520" cy="105" r="6" fill="#ef8a73"/><circle cx="640" cy="105" r="6" fill="#ef8a73"/>
+<text x="580" y="93" font-size="16" fill="#b9cbc4" text-anchor="middle">gamba lunga</text>
+<circle cx="665" cy="105" r="22" fill="#ef8a73"/>
+<text x="665" y="147" font-size="16" fill="#b9cbc4" text-anchor="middle">rosso</text>
+<path d="M690 105L850 105" stroke="#b9cbc4" stroke-width="5" stroke-linecap="round"/><circle cx="690" cy="105" r="6" fill="#b9cbc4"/><circle cx="850" cy="105" r="6" fill="#b9cbc4"/>
+<text x="770" y="93" font-size="16" fill="#b9cbc4" text-anchor="middle">gamba corta</text>
+<text x="255" y="181" font-size="19" fill="#f4f1e6" text-anchor="end">GPIO 26</text>
+<path d="M270 175L390 175" stroke="#ffc145" stroke-width="5" stroke-linecap="round"/><circle cx="270" cy="175" r="6" fill="#ffc145"/><circle cx="390" cy="175" r="6" fill="#ffc145"/>
+<rect x="390" y="155" width="130" height="40" rx="10" fill="#1c3a33" stroke="#f4f1e6" stroke-width="3"/>
+<text x="455.0" y="182.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">220 ohm</text>
+<path d="M520 175L640 175" stroke="#ffc145" stroke-width="5" stroke-linecap="round"/><circle cx="520" cy="175" r="6" fill="#ffc145"/><circle cx="640" cy="175" r="6" fill="#ffc145"/>
+<text x="580" y="163" font-size="16" fill="#b9cbc4" text-anchor="middle">gamba lunga</text>
+<circle cx="665" cy="175" r="22" fill="#ffc145"/>
+<text x="665" y="217" font-size="16" fill="#b9cbc4" text-anchor="middle">giallo</text>
+<path d="M690 175L850 175" stroke="#b9cbc4" stroke-width="5" stroke-linecap="round"/><circle cx="690" cy="175" r="6" fill="#b9cbc4"/><circle cx="850" cy="175" r="6" fill="#b9cbc4"/>
+<text x="770" y="163" font-size="16" fill="#b9cbc4" text-anchor="middle">gamba corta</text>
+<text x="255" y="251" font-size="19" fill="#f4f1e6" text-anchor="end">GPIO 27</text>
+<path d="M270 245L390 245" stroke="#5fb49c" stroke-width="5" stroke-linecap="round"/><circle cx="270" cy="245" r="6" fill="#5fb49c"/><circle cx="390" cy="245" r="6" fill="#5fb49c"/>
+<rect x="390" y="225" width="130" height="40" rx="10" fill="#1c3a33" stroke="#f4f1e6" stroke-width="3"/>
+<text x="455.0" y="252.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">220 ohm</text>
+<path d="M520 245L640 245" stroke="#5fb49c" stroke-width="5" stroke-linecap="round"/><circle cx="520" cy="245" r="6" fill="#5fb49c"/><circle cx="640" cy="245" r="6" fill="#5fb49c"/>
+<text x="580" y="233" font-size="16" fill="#b9cbc4" text-anchor="middle">gamba lunga</text>
+<circle cx="665" cy="245" r="22" fill="#5fb49c"/>
+<text x="665" y="287" font-size="16" fill="#b9cbc4" text-anchor="middle">verde</text>
+<path d="M690 245L850 245" stroke="#b9cbc4" stroke-width="5" stroke-linecap="round"/><circle cx="690" cy="245" r="6" fill="#b9cbc4"/><circle cx="850" cy="245" r="6" fill="#b9cbc4"/>
+<text x="770" y="233" font-size="16" fill="#b9cbc4" text-anchor="middle">gamba corta</text>
+<path d="M850 105L850 335" stroke="#b9cbc4" stroke-width="5" stroke-linecap="round"/><circle cx="850" cy="105" r="6" fill="#b9cbc4"/><circle cx="850" cy="335" r="6" fill="#b9cbc4"/>
+<path d="M270 335L850 335" stroke="#b9cbc4" stroke-width="5" stroke-linecap="round"/><circle cx="270" cy="335" r="6" fill="#b9cbc4"/><circle cx="850" cy="335" r="6" fill="#b9cbc4"/>
+<text x="255" y="341" font-size="19" fill="#f4f1e6" text-anchor="end">GND</text>
+<text x="560" y="362" font-size="17" fill="#b9cbc4" text-anchor="middle">massa comune</text>
+</g>
+</svg>
