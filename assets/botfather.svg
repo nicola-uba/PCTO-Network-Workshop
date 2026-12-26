@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" role="img" aria-label="Conversazione di esempio con BotFather: comando newbot, nome, username e token">
+<defs><marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc145"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fb49c"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ef8a73"/></marker></defs>
+<rect width="820" height="520" rx="16" fill="#10231f"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<text x="410" y="36" font-size="22" fill="#ffc145" text-anchor="middle" font-weight="700">@BotFather</text>
+<rect x="690" y="60" width="100" height="42" rx="14" fill="#5fb49c"/>
+<text x="708" y="87" font-size="18" fill="#10231f" text-anchor="start">/newbot</text>
+<rect x="30" y="116" width="348" height="42" rx="14" fill="#1c3a33"/>
+<text x="48" y="143" font-size="18" fill="#f4f1e6" text-anchor="start">Un nuovo bot! Come vuoi chiamarlo?</text>
+<rect x="626" y="172" width="164" height="42" rx="14" fill="#5fb49c"/>
+<text x="644" y="199" font-size="18" fill="#10231f" text-anchor="start">Meteo di Mario</text>
+<rect x="30" y="228" width="256" height="68" rx="14" fill="#1c3a33"/>
+<text x="48" y="255" font-size="18" fill="#f4f1e6" text-anchor="start">Ora scegli uno username.</text>
+<text x="48" y="281" font-size="18" fill="#f4f1e6" text-anchor="start">Deve finire con 'bot'.</text>
+<rect x="589" y="310" width="201" height="42" rx="14" fill="#5fb49c"/>
+<text x="607" y="337" font-size="18" fill="#10231f" text-anchor="start">meteo_di_mario_bot</text>
+<rect x="30" y="366" width="422" height="94" rx="14" fill="#1c3a33"/>
+<text x="48" y="393" font-size="18" fill="#f4f1e6" text-anchor="start">Fatto! Lo trovi su t.me/meteo_di_mario_bot</text>
+<text x="48" y="419" font-size="18" fill="#f4f1e6" text-anchor="start">Il token per usare l'API è:</text>
+<text x="48" y="445" font-size="18" fill="#ffc145" text-anchor="start">123456789:ABCdef... (tenetelo segreto!)</text>
+</g>
+</svg>

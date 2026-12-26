@@ -8,7 +8,7 @@ Benvenuti! Qui trovate i progetti pratici per gli studenti che svolgono da noi i
 
 **Non serve essere già esperti.** Ogni guida spiega che cosa state facendo, perché lo fate e come capire se funziona. Le parole nuove sono raccontate con parole semplici nei documenti sui concetti.
 
-Le guide descrivono **il procedimento, non la soluzione pronta**: configurazioni e programmi li scrivete voi, con l'aiuto della documentazione e del tutor. Sbagliare fa parte del percorso.
+In ogni fase trovate prima **la spiegazione**, poi la parte **In pratica**, con i passaggi, i comandi e il codice di esempio commentato. Non limitatevi a copiare: cambiate qualcosa, osservate che cosa succede e provate le sfide "Provate voi". Sbagliare fa parte del percorso.
 
 ## Progetti
 

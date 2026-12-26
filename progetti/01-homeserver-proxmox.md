@@ -29,10 +29,25 @@ Un PC senza sistema operativo non sa fare quasi nulla. Per installarne uno serve
 
 1. **Disegnate lo schema della rete.** Segnate router, server e PC con i loro indirizzi IP. Sembra tempo perso, ma quando qualcosa non comunicherà sarà il primo foglio che guarderete.
 2. **Scaricate la ISO di Proxmox VE** dal sito ufficiale. Una ISO è un unico file che contiene l'intero disco di installazione.
-3. **Verificate il checksum SHA256.** È una specie di impronta digitale del file. Calcolatela sul vostro PC e confrontatela con quella pubblicata sul sito: se sono uguali, il file è completo e nessuno lo ha modificato. Cercate quale comando la calcola sul vostro sistema operativo.
+3. **Verificate il checksum SHA256.** È una specie di impronta digitale del file. Calcolatela sul vostro PC e confrontatela con quella pubblicata sul sito: se sono uguali, il file è completo e nessuno lo ha modificato.
 4. **Scrivete la ISO sulla chiavetta** con balenaEtcher, oppure con Rufus in modalità DD. Copiare semplicemente il file non basta: questi programmi rendono la chiavetta *avviabile*.
 5. **Entrate nel BIOS/UEFI del server.** È il piccolo programma che parte prima del sistema operativo. Ci si entra premendo un tasto all'accensione, spesso Canc, F2 o F12.
 6. **Attivate la virtualizzazione**, che può chiamarsi VT-x, AMD-V o SVM. Permette al processore di eseguire le macchine virtuali in modo efficiente. Poi impostate l'avvio da USB.
+
+### In pratica
+
+1. Aprite la [pagina di download](https://www.proxmox.com/en/downloads), scegliete *Proxmox Virtual Environment* e scaricate l'ultima *ISO Installer*. Copiate anche il codice SHA256 indicato accanto.
+2. Aprite un terminale nella cartella dei download e calcolate l'impronta, mettendo il nome del vostro file:
+
+   | Sistema | Comando |
+   |---|---|
+   | Windows (PowerShell) | `Get-FileHash .\proxmox-ve.iso` |
+   | macOS | `shasum -a 256 proxmox-ve.iso` |
+   | Linux | `sha256sum proxmox-ve.iso` |
+
+3. Confrontate il risultato con il codice del sito: maiuscole e minuscole non contano, tutto il resto deve coincidere.
+4. In balenaEtcher premete *Flash from file* e scegliete la ISO, poi *Select target* e scegliete la chiavetta, infine *Flash!*. Controllate la dimensione dell'unità selezionata: deve essere quella della chiavetta.
+5. Inserite la chiavetta nel server, accendetelo e premete subito, più volte, il tasto del BIOS.
 
 > **Se non va:** se il PC ignora la chiavetta, controllate l'ordine di avvio nel BIOS, provate un'altra porta USB e infine riscrivete la chiavetta.
 
@@ -70,6 +85,16 @@ Proxmox si amministra da una pagina web. Il server ospita un piccolo sito e voi 
 
 Negli archivi ne vedrete di solito due: `local` conserva file come ISO e backup, `local-lvm` conserva i dischi delle VM.
 
+### In pratica
+
+1. Aprite `https://192.168.1.10:8006`, con l'IP del vostro server. Nell'avviso del browser scegliete *Avanzate* e poi *Procedi*.
+2. Entrate con utente `root`, la password scelta e realm *Linux PAM standard authentication*. Un messaggio dice che non avete un abbonamento: premete *OK*.
+3. A sinistra selezionate il nodo (`pve`), poi **Updates → Repositories**.
+4. Selezionate una riga che contiene `enterprise` e premete **Disable**. Ripetete per tutte quelle che lo contengono, compresa quella di Ceph.
+5. Premete **Add**, scegliete **No-Subscription** e confermate.
+6. Tornate su **Updates**, premete **Refresh** e aspettate che compaia `TASK OK`. Poi premete **Upgrade**: si apre una finestra in cui confermare con `y`.
+7. Se serve, premete **Reboot** in alto a destra e rientrate dopo un paio di minuti.
+
 > **Se non va:** se la pagina non si apre, provate `ping` verso il server. Se non risponde, il problema è nella rete: cavo, IP o maschera. Se risponde, controllate di aver scritto `https` e la porta 8006.
 
 ## Fase 4: la prima macchina virtuale
@@ -85,6 +110,24 @@ Ora create un computer dentro il computer. Sceglierete i suoi componenti come se
 5. **Collegate la rete a `vmbr0`**, lo switch virtuale che porta alla rete del laboratorio.
 6. **Attivate QEMU Guest Agent.** È un piccolo aiutante dentro la VM: comunica a Proxmox l'indirizzo IP e permette spegnimenti e backup più ordinati.
 
+#### In pratica
+
+1. Selezionate lo storage **local (pve) → ISO Images → Upload** e caricate la ISO di Ubuntu Server.
+2. Premete **Create VM** in alto a destra e compilate le schede:
+
+   | Scheda | Che cosa impostare |
+   |---|---|
+   | General | *Name*: `ubuntu-vm` |
+   | OS | la ISO di Ubuntu appena caricata |
+   | System | spuntate *Qemu Agent*, il resto resta com'è |
+   | Disks | *Bus*: SCSI, *Storage*: `local-lvm`, *Disk size*: 20 |
+   | CPU | *Cores*: 2 |
+   | Memory | 2048 (sono MiB, cioè 2 GB) |
+   | Network | *Bridge*: `vmbr0`, *Model*: VirtIO |
+   | Confirm | rileggete e premete *Finish* |
+
+3. La VM compare a sinistra con un numero, il suo **ID**. Il primo di solito è 100.
+
 ### Installare Ubuntu Server
 
 1. Avviate la VM e aprite la sua console, cioè il suo monitor virtuale. L'installazione si usa con frecce, Tab, Spazio e Invio.
@@ -94,12 +137,51 @@ Ora create un computer dentro il computer. Sceglierete i suoi componenti come se
 5. **Selezionate l'installazione del server OpenSSH.** Senza, potreste usare la VM solo dalla console.
 6. Al termine riavviate. Se richiesto, rimuovete la ISO dal lettore virtuale.
 
+#### In pratica
+
+1. Selezionate la VM, premete **Start** e poi **Console**. Scegliete *Try or Install Ubuntu Server*.
+2. Scegliete lingua e tastiera, poi il tipo di installazione *Ubuntu Server*.
+3. Nella schermata di rete selezionate la scheda, poi **Edit IPv4 → Manual** e compilate con i vostri dati:
+
+   | Campo | Esempio |
+   |---|---|
+   | Subnet | `192.168.1.0/24` |
+   | Address | `192.168.1.11` |
+   | Gateway | `192.168.1.1` |
+   | Name servers | `192.168.1.1` |
+
+   *Subnet* indica l'intera rete, quindi termina con 0. *Address* è l'indirizzo della sola VM.
+4. Lasciate vuoto il proxy e confermate l'archivio dei pacchetti proposto.
+5. Per il disco scegliete *Use an entire disk*. Nel riepilogo selezionate `ubuntu-lv`, poi **Edit**, e in *Size* scrivete il valore massimo indicato.
+6. Inserite nome, nome del server (`ubuntu-vm`), utente e password.
+7. Spuntate **Install OpenSSH server** con la barra spaziatrice. Non selezionate altri programmi e proseguite.
+8. Alla fine scegliete *Reboot Now*. Se chiede di rimuovere il disco di installazione, premete Invio.
+
 ### Primo utilizzo
 
 1. **Dal vostro PC collegatevi via SSH**, scrivendo nel terminale `ssh utente@indirizzo` con i vostri dati. Alla prima connessione vi viene chiesto di confermare l'impronta del server: serve a riconoscerlo le volte successive.
 2. Aggiornate il sistema con `sudo apt update` e poi `sudo apt upgrade`. Il primo rinnova l'elenco, il secondo installa.
 3. Installate il pacchetto `qemu-guest-agent`, l'altra metà dell'opzione attivata prima.
 4. **Spegnete del tutto la VM e riaccendetela.** Un semplice riavvio dall'interno non basta, perché Proxmox deve collegare il nuovo componente. Ora nel riepilogo compare l'indirizzo IP.
+
+#### In pratica
+
+Dal vostro PC, con l'utente creato durante l'installazione:
+
+```bash
+ssh mario@192.168.1.11
+```
+
+Rispondete `yes` alla domanda sull'impronta e scrivete la password. Il testo a inizio riga ora mostra il nome della VM: i comandi vengono eseguiti lì.
+
+```bash
+sudo apt update
+sudo apt upgrade
+sudo apt install qemu-guest-agent
+sudo poweroff
+```
+
+Riaccendete la VM da Proxmox con **Start**. Dopo un minuto, in **Summary**, alla voce *IPs* compare l'indirizzo.
 
 ## Fase 5: il primo container
 
@@ -123,6 +205,37 @@ Guardate bene l'ultima riga: il container mostra il kernel di **Proxmox**, non u
 
 ![Confronto a strati tra macchine virtuali e container](../assets/vm-container.svg)
 
+### In pratica
+
+1. Selezionate **local (pve) → CT Templates → Templates**, cercate `ubuntu-26.04` e premete **Download**.
+2. Premete **Create CT** in alto a destra:
+
+   | Scheda | Che cosa impostare |
+   |---|---|
+   | General | *Hostname*: `ubuntu-ct`, una password, *Unprivileged container* spuntato |
+   | Template | quello appena scaricato |
+   | Disks | 8 GiB |
+   | CPU | 1 core |
+   | Memory | 512 MiB |
+   | Network | *Bridge*: `vmbr0`, *IPv4*: Static, `192.168.1.12/24`, *Gateway*: `192.168.1.1` |
+   | DNS | lasciate i valori dell'host |
+
+3. Avviatelo, aprite la **Console** ed entrate come `root` con la password scelta. Se lo schermo è nero, premete Invio.
+4. Aggiornate il sistema. Qui siete già `root`, quindi `sudo` non serve:
+
+   ```bash
+   apt update
+   apt upgrade
+   ```
+
+5. Raccogliete i dati per la tabella, eseguendo gli stessi comandi nella VM e nel container:
+
+   ```bash
+   uname -r    # versione del kernel
+   free -h     # memoria usata
+   df -h /     # spazio occupato
+   ```
+
 ## Fase 6: rompere e riparare
 
 Un buon sistemista non è chi non sbaglia mai, ma chi sa tornare indietro. Qui sbaglierete apposta, in un ambiente sicuro.
@@ -132,9 +245,29 @@ Un buon sistemista non è chi non sbaglia mai, ma chi sa tornare indietro. Qui s
 ### Snapshot
 
 1. Create uno snapshot della VM e dategli un nome chiaro, per esempio `prima-del-danno`.
-2. **Fate un danno volontario**, per esempio cancellate un file di configurazione. Controllate due volte di essere nella VM e non nel server Proxmox.
+2. **Fate un danno volontario**, cancellando un programma di sistema. Controllate due volte di essere nella VM e non nel server Proxmox.
 3. Verificate che qualcosa non funzioni più, poi tornate allo snapshot.
 4. Controllate che tutto sia come prima. Tutto ciò che è stato fatto dopo lo snapshot è sparito: tenetelo presente quando lo userete davvero.
+
+#### In pratica
+
+1. Selezionate la VM, poi **Snapshots → Take Snapshot**, e scrivete il nome `prima-del-danno`.
+2. Collegatevi alla VM in SSH e controllate dove siete. Deve rispondere `ubuntu-vm`, **non** `pve`:
+
+   ```bash
+   hostname
+   ```
+
+3. Ora il danno: cancellate il programma che elenca i file.
+
+   ```bash
+   sudo rm /usr/bin/ls
+   ls
+   ```
+
+   Il sistema risponde che il comando non esiste più.
+4. In Proxmox selezionate lo snapshot e premete **Rollback**. Se poi la VM risulta spenta, riavviatela.
+5. Ricollegatevi e provate di nuovo `ls`: è tornato.
 
 ### Backup
 
@@ -142,6 +275,15 @@ Un buon sistemista non è chi non sbaglia mai, ma chi sa tornare indietro. Qui s
 2. **Ripristinatelo con un ID diverso**, ottenendo una copia. Spegnete l'originale prima di avviarla: hanno lo stesso indirizzo IP e andrebbero in conflitto.
 3. Controllate che la copia funzioni. **Un backup mai ripristinato è solo una speranza**: non sapete se funziona.
 4. Guardate dove è stato salvato il file. Se sta sullo stesso disco, che cosa succederebbe con un guasto? In un'azienda andrebbe copiato altrove.
+
+#### In pratica
+
+1. Selezionate il container, poi **Backup → Backup now**. Scegliete lo storage `local` e la modalità *Snapshot*, quindi avviate. Alla fine deve comparire `TASK OK`.
+2. Spegnete il container originale con **Shutdown**.
+3. Andate in **local (pve) → Backups**, selezionate il file e premete **Restore**.
+4. In *CT* scrivete un ID libero, per esempio 201, e scegliete lo storage `local-lvm`.
+5. Avviate la copia ed entrate per controllare che ci sia tutto.
+6. Finita la prova, spegnete la copia ed eliminatela con **More → Remove**. Leggete bene l'ID prima di confermare: l'eliminazione è definitiva.
 
 ## Verifica finale
 
