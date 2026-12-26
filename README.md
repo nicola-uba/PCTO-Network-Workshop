@@ -54,6 +54,18 @@ Proteggete un server con chiavi SSH, firewall e Fail2ban e dimostrate il risulta
 
 **Difficoltà:** intermedia · [Concetti da capire prima](concetti/07-hardening-linux.md) · [Vai alla guida →](progetti/07-hardening-linux.md)
 
+### 8. Pulsante "accendi il PC" con ESP32
+
+Programmate una piccola scheda con il Wi-Fi e accendete un computer a distanza premendo un pulsante. È il punto di partenza per i progetti con ESP32.
+
+**Difficoltà:** base · [Concetti da capire prima](concetti/08-esp32.md) · [Vai alla guida →](progetti/08-pulsante-accendi-pc.md)
+
+### 9. Portale Wi-Fi dimostrativo con ESP32
+
+Create una rete con una finta pagina di accesso che spiega i rischi dei Wi-Fi aperti, senza raccogliere alcun dato.
+
+**Difficoltà:** intermedia · [Concetti da capire prima](concetti/09-wifi-aperti.md) · [Vai alla guida →](progetti/09-portale-wifi.md)
+
 ## Come lavorare
 
 1. Leggete i concetti, poi tutta la guida, prima di iniziare.

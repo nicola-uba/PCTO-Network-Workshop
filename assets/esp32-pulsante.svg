@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-label="Pulsante collegato tra GPIO 4 e GND">
+<defs><marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc145"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fb49c"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ef8a73"/></marker></defs>
+<rect width="960" height="300" rx="16" fill="#10231f"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<rect x="60" y="40" width="280" height="210" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="200.0" y="70" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">ESP32</text>
+<rect x="620" y="40" width="280" height="210" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="760.0" y="70" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Pulsante</text>
+<text x="325" y="136" font-size="19" fill="#f4f1e6" text-anchor="end">GPIO 4</text>
+<path d="M340 130L620 130" stroke="#ffc145" stroke-width="5" stroke-linecap="round"/><circle cx="340" cy="130" r="6" fill="#ffc145"/><circle cx="620" cy="130" r="6" fill="#ffc145"/>
+<text x="640" y="136" font-size="19" fill="#f4f1e6" text-anchor="start">un lato</text>
+<text x="325" y="206" font-size="19" fill="#f4f1e6" text-anchor="end">GND</text>
+<path d="M340 200L620 200" stroke="#b9cbc4" stroke-width="5" stroke-linecap="round"/><circle cx="340" cy="200" r="6" fill="#b9cbc4"/><circle cx="620" cy="200" r="6" fill="#b9cbc4"/>
+<text x="640" y="206" font-size="19" fill="#f4f1e6" text-anchor="start">l'altro lato</text>
+<text x="480" y="282" font-size="18" fill="#b9cbc4" text-anchor="middle">Premuto, il pulsante unisce i due fili e il pin passa a LOW</text>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-label="Il telefono chiede un sito, ma il DNS dell'access point lo porta alla pagina del portale">
+<defs><marker id="y" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc145"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5fb49c"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ef8a73"/></marker></defs>
+<rect width="960" height="330" rx="16" fill="#10231f"/>
+<g font-family="Helvetica, Arial, sans-serif">
+<rect x="25" y="105" width="200" height="100" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="125.0" y="150.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Telefono</text>
+<text x="125.0" y="175.0" font-size="17" fill="#b9cbc4" text-anchor="middle">collegato al Wi-Fi</text>
+<rect x="500" y="25" width="435" height="275" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="717.5" y="55" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Access point: 192.168.4.1</text>
+<rect x="530" y="80" width="375" height="80" rx="10" fill="#1c3a33" stroke="#ffc145" stroke-width="3"/>
+<text x="717.5" y="115.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">DNS</text>
+<text x="717.5" y="140.0" font-size="17" fill="#b9cbc4" text-anchor="middle">risponde sempre 192.168.4.1</text>
+<rect x="530" y="195" width="375" height="80" rx="10" fill="#1c3a33" stroke="#5fb49c" stroke-width="3"/>
+<text x="717.5" y="230.0" font-size="20" fill="#f4f1e6" text-anchor="middle" font-weight="700">Server web</text>
+<text x="717.5" y="255.0" font-size="17" fill="#b9cbc4" text-anchor="middle">consegna la pagina del portale</text>
+<path d="M228 130L527 115" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<text x="377.5" y="106.5" font-size="17" fill="#ffc145" text-anchor="middle">1. Dov'è example.com?</text>
+<path d="M527 140L228 155" stroke="#5fb49c" stroke-width="3" fill="none" marker-end="url(#g)"/>
+<text x="377.5" y="173.5" font-size="17" fill="#b9cbc4" text-anchor="middle">2. È a 192.168.4.1</text>
+<path d="M228 190L527 235" stroke="#ffc145" stroke-width="3" fill="none" marker-end="url(#y)"/>
+<text x="377.5" y="244.5" font-size="17" fill="#ffc145" text-anchor="middle">3. Mi dai la pagina?</text>
+</g>
+</svg>
