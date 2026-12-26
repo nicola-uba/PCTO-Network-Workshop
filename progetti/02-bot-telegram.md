@@ -47,7 +47,7 @@ Telegram deve sapere che il vostro bot esiste. La registrazione si fa parlando c
 
 ### In pratica
 
-![Esempio di conversazione con BotFather per creare un bot](../assets/botfather.svg)
+![Esempio di conversazione con BotFather per creare un bot](../assets/botfather.png)
 
 BotFather risponde in inglese: lo schema riassume la conversazione in italiano.
 
@@ -130,7 +130,7 @@ Ora si prepara il banco da lavoro. Lo si fa una volta sola e si evitano molti pr
    git status
    ```
 
-   Nell'elenco **non** deve comparire `.env`. Se è così:
+   Nell'elenco **non** deve comparire `.env`. Se compare, ricontrollate `.gitignore`. Se non c'è, salvate:
 
    ```bash
    git add .
