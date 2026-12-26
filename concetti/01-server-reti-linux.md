@@ -73,6 +73,25 @@ Con `192.168.1.10/24` i primi tre numeri indicano la rete, l'ultimo il dispositi
 
 Il gateway è l'uscita della rete. Quando un dispositivo deve raggiungere un indirizzo che non è tra i suoi vicini, consegna i dati al gateway, che li inoltra. Di solito è il router. Se il gateway è sbagliato si raggiungono i computer vicini, ma non Internet.
 
+### L'indirizzo pubblico
+
+In una normale rete di casa il router è l'unico dispositivo che ha **due indirizzi**:
+
+- uno **privato**, verso la rete locale, per esempio `192.168.1.1`;
+- uno **pubblico**, verso Internet, assegnato dal fornitore della connessione.
+
+PC, telefoni e server hanno solo indirizzi privati, che su Internet non valgono. Quando uno di loro visita un sito, il router mette il proprio indirizzo pubblico al posto di quello privato, si annota chi ha fatto la richiesta e, quando arriva la risposta, la consegna al dispositivo giusto. Questa sostituzione si chiama **NAT** (*Network Address Translation*).
+
+È come il centralino di un'azienda: da fuori si vede un solo numero, all'interno ognuno ha il proprio.
+
+Due conseguenze:
+
+- i siti vedono lo stesso indirizzo per tutti i dispositivi della casa;
+- da Internet non si può raggiungere direttamente un vostro server. Bisogna dire al router a quale dispositivo consegnare le richieste in arrivo su una certa porta: è il **port forwarding**.
+
+> [!NOTE]
+> Ci sono delle eccezioni. Alcuni fornitori danno anche al router un indirizzo non pubblico e condividono quello pubblico tra più clienti (*CGNAT*). Con **IPv6**, la versione più recente degli indirizzi IP, ogni dispositivo può averne uno pubblico.
+
 ## DNS
 
 ![Il browser chiede l'indirizzo al DNS e poi contatta il server](../assets/dns.svg)
@@ -163,3 +182,4 @@ Lo snapshot resta legato al disco originale: se il disco si guasta, spariscono e
 4. Che differenza c'è tra `apt update` e `apt upgrade`?
 5. Quali di questi indirizzi sono privati: `10.4.0.1`, `172.32.0.1`, `192.168.5.9`?
 6. Un sito gira su una VM. Perché aprendo `http://127.0.0.1` dal vostro PC non lo vedete?
+7. PC e telefono sono collegati allo stesso router. Un sito vede due indirizzi diversi o uno solo? Perché?
