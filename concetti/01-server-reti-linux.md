@@ -69,7 +69,7 @@ Con `192.168.1.10/24` i primi tre numeri indicano la rete, l'ultimo il dispositi
 
 ## Gateway
 
-![Una rete locale con router, server, PC e telefono](../assets/rete-locale.svg)
+![Il router ha un IP pubblico verso Internet e uno privato verso la rete locale](../assets/rete-locale.svg)
 
 Il gateway è l'uscita della rete. Quando un dispositivo deve raggiungere un indirizzo che non è tra i suoi vicini, consegna i dati al gateway, che li inoltra. Di solito è il router. Se il gateway è sbagliato si raggiungono i computer vicini, ma non Internet.
 
