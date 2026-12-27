@@ -2,6 +2,8 @@
 
 [← Tutti i progetti](../README.md)
 
+![Progetto 7: Hardening di un server Linux](../assets/testate/07-hardening.svg)
+
 **Difficoltà:** intermedia · **Prerequisiti:** [progetto 1](01-homeserver-proxmox.md) · **Da leggere prima:** [Concetti: proteggere un server Linux](../concetti/07-hardening-linux.md)
 
 ## Che cosa realizzerete

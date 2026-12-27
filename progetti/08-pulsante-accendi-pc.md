@@ -2,6 +2,8 @@
 
 [← Tutti i progetti](../README.md)
 
+![Progetto 8: Pulsante "accendi il PC"](../assets/testate/08-accendi-pc.svg)
+
 **Difficoltà:** base · **Prerequisiti:** nessuno, se non avete mai usato un ESP32 iniziate da qui · **Da leggere prima:** [Concetti: ESP32 ed elettronica di base](../concetti/08-esp32.md)
 
 ## Che cosa realizzerete

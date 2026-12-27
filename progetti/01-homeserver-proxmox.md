@@ -2,6 +2,8 @@
 
 [← Tutti i progetti](../README.md)
 
+![Progetto 1: HomeServer con Proxmox VE](../assets/testate/01-homeserver-proxmox.svg)
+
 **Difficoltà:** base · **Prerequisiti:** nessuno · **Da leggere prima:** [Concetti: server, reti e Linux](../concetti/01-server-reti-linux.md)
 
 ## Che cosa realizzerete

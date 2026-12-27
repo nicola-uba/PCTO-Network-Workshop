@@ -2,6 +2,8 @@
 
 [← Tutti i progetti](../README.md)
 
+![Progetto 10: LED comandati dal telefono](../assets/testate/10-led-telefono.svg)
+
 **Difficoltà:** base · **Prerequisiti:** la fase 1 del [progetto 8](08-pulsante-accendi-pc.md), per preparare l'Arduino IDE · **Da leggere prima:** [Concetti: ESP32 ed elettronica di base](../concetti/08-esp32.md)
 
 ## Che cosa realizzerete

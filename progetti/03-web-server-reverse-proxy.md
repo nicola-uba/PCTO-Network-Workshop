@@ -2,6 +2,8 @@
 
 [← Tutti i progetti](../README.md)
 
+![Progetto 3: Server web, HTTPS e WAF](../assets/testate/03-web-server.svg)
+
 **Difficoltà:** intermedia · **Prerequisiti:** [progetto 1](01-homeserver-proxmox.md) · **Da leggere prima:** [Concetti: web, HTTPS e sicurezza](../concetti/03-web-https-sicurezza.md)
 
 ## Che cosa realizzerete

@@ -2,6 +2,8 @@
 
 [← Tutti i progetti](../README.md)
 
+![Progetto 2: Bot Telegram in Python](../assets/testate/02-bot-telegram.svg)
+
 **Difficoltà:** base · **Prerequisiti:** le basi di Python (variabili, funzioni, condizioni) · **Da leggere prima:** [Concetti: API, bot e strumenti di programmazione](../concetti/02-api-bot.md)
 
 ## Che cosa realizzerete

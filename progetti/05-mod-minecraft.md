@@ -2,6 +2,8 @@
 
 [← Tutti i progetti](../README.md)
 
+![Progetto 5: Mod in Java per Minecraft](../assets/testate/05-mod-minecraft.svg)
+
 **Difficoltà:** avanzata · **Prerequisiti:** le basi di Java (variabili, condizioni, metodi) · **Da leggere prima:** [Concetti: Java e le mod di Minecraft](../concetti/05-java-mod.md)
 
 ## Che cosa realizzerete

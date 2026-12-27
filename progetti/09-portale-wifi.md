@@ -2,6 +2,8 @@
 
 [← Tutti i progetti](../README.md)
 
+![Progetto 9: Portale Wi-Fi dimostrativo](../assets/testate/09-portale-wifi.svg)
+
 **Difficoltà:** intermedia · **Prerequisiti:** la fase 1 del [progetto 8](08-pulsante-accendi-pc.md) · **Da leggere prima:** [Concetti: Wi-Fi aperti e portali di accesso](../concetti/09-wifi-aperti.md)
 
 ## Che cosa realizzerete

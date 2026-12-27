@@ -2,6 +2,8 @@
 
 [← Tutti i progetti](../README.md)
 
+![Progetto 6: DNS con blocco della pubblicità](../assets/testate/06-dns.svg)
+
 **Difficoltà:** base · **Prerequisiti:** [progetto 1](01-homeserver-proxmox.md) · **Da leggere prima:** [Concetti: DNS e blocco della pubblicità](../concetti/06-dns-filtro.md)
 
 ## Che cosa realizzerete

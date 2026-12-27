@@ -2,6 +2,8 @@
 
 [← Tutti i progetti](../README.md)
 
+![Progetto 4: Server Minecraft Java e Bedrock](../assets/testate/04-server-minecraft.svg)
+
 **Difficoltà:** intermedia · **Prerequisiti:** [progetto 1](01-homeserver-proxmox.md) · **Da leggere prima:** [Concetti: come funziona un server di gioco](../concetti/04-server-di-gioco.md)
 
 ## Che cosa realizzerete
